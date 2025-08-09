@@ -1,0 +1,28 @@
+.board{
+    display: flex;
+}
+.menu{
+    margin:2px;
+    padding: 8px;
+    border: 2px solid grey;
+    width: 20vw;
+    height: 100vh;
+}
+.panel{
+    background-color: black;
+    margin:0px;
+    border: 2px solid black;
+    width: 79vw;
+    padding: 10px;
+    color: white;
+}
+.logoutbtn{
+    /* padding-top:; */
+    margin-top: 75vh;
+    bottom: 0px;
+    top:100px;
+}
+
+.profile-section1{
+    display: flex
+}
